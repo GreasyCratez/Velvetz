@@ -1,0 +1,33 @@
+{
+  "name": "Velvetz Mic",
+  "manufacturer": "GreasyCratez",
+  "version": "0.1.0",
+  "format": "vst2",
+  "kind": "effect",
+  "uid": "VvMc",
+  "numInputs": 2,
+  "numOutputs": 2,
+  "category": "Effect",
+  "shortName": "Velvetz Mic",
+  "knobs": [
+    {
+      "parameter": 0,
+      "label": "Level"
+    },
+    {
+      "parameter": 1,
+      "label": "Thru"
+    },
+    {
+      "parameter": 2,
+      "label": "Send"
+    }
+  ],
+  "shiftKnobs": [],
+  "file32": "VST/velvetz-mic-arm32.so",
+  "file64": "VST/velvetz-mic-arm64.so",
+  "description": "Sends the audio of the track it is inserted on to the Velvetz string machine, so a voice can sing the chords you hold.",
+  "author": "GreasyCratez",
+  "url": "https://greasy.wtf/cratez",
+  "license": "MIT"
+}

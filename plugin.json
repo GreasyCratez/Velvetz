@@ -1,0 +1,18 @@
+{
+  "name": "Velvetz",
+  "manufacturer": "GreasyCratez",
+  "version": "0.2.0",
+  "sdk-version": "1.2",
+  "format": "vst2",
+  "kind": "instrument",
+  "uid": "Vvtz",
+  "numInputs": 0,
+  "numOutputs": 2,
+  "category": "Synth",
+  "file32": "VST/velvetz-arm32.so",
+  "file64": "VST/velvetz-arm64.so",
+  "description": "String machine in the spirit of the 1970s ensembles. One Register knob sweeps from violin through viola, cello, brass and organ to choir; every sound runs through a triple delay-line ensemble. Beside the strings: a choir of men and women that can sing words, a contrabass and cello section, a solo section from bass to electric piano to lead, and a sixteen-band voice that lets a microphone sing the chords (with the Velvetz Mic effect on the microphone's track). One-key soul chords, phaser, echo, reverb and old tape.",
+  "author": "GreasyCratez",
+  "url": "https://greasy.wtf/cratez",
+  "license": "MIT"
+}

@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "velvetz",
+  "kind": "instrument",
+  "style": "polysynth",
+  "family": "Synth",
+  "tags": [
+    "ensemble",
+    "vintage",
+    "polyphonic",
+    "pads",
+    "choir",
+    "vocoder",
+    "lo-fi"
+  ],
+  "clap": [
+    "instrument",
+    "synthesizer",
+    "stereo"
+  ],
+  "vst3": "Instrument|Synth"
+}

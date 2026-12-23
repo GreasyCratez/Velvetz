@@ -1,0 +1,17 @@
+{
+  "kit": { "theme": "violet", "accent": "ffe29ad0" },
+  "qlinkGroups": "columns",
+  "style": { "background": "ff2b282b", "accent": "fff0b0e2", "text": "ffffffff", "muted": "ffeee5d2" },
+  "pages": [
+    {
+      "name": "MIC",
+      "background": "mic_page.png",
+      "art": [ { "image": "mic_lamp.png", "x": 649, "y": 62, "w": 300, "h": 430, "param": "Send", "frames": 2 } ],
+      "controls": [
+        { "param": "Level", "widget": "knob" }, "empty", "empty", "empty",
+        { "param": "Thru", "widget": "switch" }, "empty", "empty", "empty",
+        { "param": "Send", "widget": "switch" }
+      ]
+    }
+  ]
+}
